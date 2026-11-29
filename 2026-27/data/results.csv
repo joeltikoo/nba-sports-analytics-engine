@@ -1,0 +1,287 @@
+date,home_team,away_team,home_pts,away_pts,neutral,home_win,margin
+2026-10-20,Detroit Pistons,Boston Celtics,121,113,False,True,8
+2026-10-20,New York Knicks,Philadelphia 76ers,100,106,False,False,-6
+2026-10-20,San Antonio Spurs,Oklahoma City Thunder,104,116,False,False,-12
+2026-10-21,Miami Heat,Minnesota Timberwolves,106,131,False,False,-25
+2026-10-21,Los Angeles Lakers,Golden State Warriors,127,105,False,True,22
+2026-10-21,Orlando Magic,Atlanta Hawks,125,132,False,False,-7
+2026-10-21,Washington Wizards,Milwaukee Bucks,128,116,False,True,12
+2026-10-21,Brooklyn Nets,Charlotte Hornets,103,110,False,False,-7
+2026-10-21,Toronto Raptors,Chicago Bulls,135,92,False,True,43
+2026-10-21,Memphis Grizzlies,Utah Jazz,123,103,False,True,20
+2026-10-21,New Orleans Pelicans,Indiana Pacers,120,123,False,False,-3
+2026-10-21,Houston Rockets,Dallas Mavericks,128,110,False,True,18
+2026-10-21,Portland Trail Blazers,Phoenix Suns,124,83,False,True,41
+2026-10-21,LA Clippers,Sacramento Kings,121,96,False,True,25
+2026-10-22,Philadelphia 76ers,Cleveland Cavaliers,114,106,False,True,8
+2026-10-22,Oklahoma City Thunder,Denver Nuggets,96,84,False,True,12
+2026-10-23,Boston Celtics,New York Knicks,107,103,False,True,4
+2026-10-23,San Antonio Spurs,Houston Rockets,110,114,False,False,-4
+2026-10-23,Charlotte Hornets,Atlanta Hawks,81,128,False,False,-47
+2026-10-23,Indiana Pacers,Dallas Mavericks,105,121,False,False,-16
+2026-10-23,Orlando Magic,Minnesota Timberwolves,93,115,False,False,-22
+2026-10-23,Washington Wizards,Toronto Raptors,102,112,False,False,-10
+2026-10-23,Miami Heat,Detroit Pistons,111,128,False,False,-17
+2026-10-23,Milwaukee Bucks,Chicago Bulls,125,132,False,False,-7
+2026-10-23,Utah Jazz,New Orleans Pelicans,120,119,False,True,1
+2026-10-23,Golden State Warriors,Memphis Grizzlies,108,111,False,False,-3
+2026-10-23,Los Angeles Lakers,LA Clippers,125,117,False,True,8
+2026-10-23,Sacramento Kings,Portland Trail Blazers,120,128,False,False,-8
+2026-10-24,Charlotte Hornets,Miami Heat,115,110,False,True,5
+2026-10-24,Cleveland Cavaliers,Brooklyn Nets,125,121,False,True,4
+2026-10-24,Philadelphia 76ers,Milwaukee Bucks,127,116,False,True,11
+2026-10-24,Atlanta Hawks,Houston Rockets,114,121,False,False,-7
+2026-10-24,Chicago Bulls,Washington Wizards,120,124,False,False,-4
+2026-10-24,Dallas Mavericks,San Antonio Spurs,106,122,False,False,-16
+2026-10-24,Denver Nuggets,New Orleans Pelicans,141,135,False,True,6
+2026-10-24,Phoenix Suns,Golden State Warriors,131,122,False,True,9
+2026-10-25,Utah Jazz,Los Angeles Lakers,123,132,False,False,-9
+2026-10-25,Brooklyn Nets,Indiana Pacers,109,136,False,False,-27
+2026-10-25,New York Knicks,Orlando Magic,102,111,False,False,-9
+2026-10-25,Minnesota Timberwolves,Toronto Raptors,117,94,False,True,23
+2026-10-25,Oklahoma City Thunder,LA Clippers,108,101,False,True,7
+2026-10-25,Philadelphia 76ers,Detroit Pistons,93,106,False,False,-13
+2026-10-25,Sacramento Kings,Memphis Grizzlies,112,123,False,False,-11
+2026-10-26,Charlotte Hornets,Washington Wizards,110,103,False,True,7
+2026-10-26,Cleveland Cavaliers,Minnesota Timberwolves,127,125,False,True,2
+2026-10-26,Boston Celtics,Chicago Bulls,134,99,False,True,35
+2026-10-26,Miami Heat,Dallas Mavericks,109,113,False,False,-4
+2026-10-26,Milwaukee Bucks,Indiana Pacers,110,102,False,True,8
+2026-10-26,Oklahoma City Thunder,Phoenix Suns,125,114,False,True,11
+2026-10-26,Houston Rockets,Atlanta Hawks,120,110,False,True,10
+2026-10-26,Utah Jazz,Memphis Grizzlies,105,110,False,False,-5
+2026-10-26,Denver Nuggets,Golden State Warriors,114,134,False,False,-20
+2026-10-27,Boston Celtics,Brooklyn Nets,125,124,False,True,1
+2026-10-27,New York Knicks,Detroit Pistons,111,97,False,True,14
+2026-10-27,San Antonio Spurs,Sacramento Kings,130,103,False,True,27
+2026-10-27,Los Angeles Lakers,Portland Trail Blazers,129,136,False,False,-7
+2026-10-28,Atlanta Hawks,Miami Heat,117,129,False,False,-12
+2026-10-28,Cleveland Cavaliers,Washington Wizards,121,111,False,True,10
+2026-10-28,Detroit Pistons,Charlotte Hornets,97,89,False,True,8
+2026-10-28,Indiana Pacers,Philadelphia 76ers,109,114,False,False,-5
+2026-10-28,Toronto Raptors,Orlando Magic,129,99,False,True,30
+2026-10-28,Chicago Bulls,New York Knicks,127,133,False,False,-6
+2026-10-28,Milwaukee Bucks,Houston Rockets,100,132,False,False,-32
+2026-10-28,Minnesota Timberwolves,Golden State Warriors,114,119,False,False,-5
+2026-10-28,New Orleans Pelicans,Denver Nuggets,91,104,False,False,-13
+2026-10-28,Utah Jazz,San Antonio Spurs,111,117,False,False,-6
+2026-10-28,Dallas Mavericks,Oklahoma City Thunder,120,96,False,True,24
+2026-10-28,LA Clippers,Los Angeles Lakers,87,103,False,False,-16
+2026-10-29,Atlanta Hawks,Cleveland Cavaliers,114,111,False,True,3
+2026-10-29,New Orleans Pelicans,Sacramento Kings,132,120,False,True,12
+2026-10-29,Portland Trail Blazers,Memphis Grizzlies,103,124,False,False,-21
+2026-10-30,Washington Wizards,Charlotte Hornets,95,79,False,True,16
+2026-10-30,Boston Celtics,Chicago Bulls,125,111,False,True,14
+2026-10-30,Brooklyn Nets,Detroit Pistons,94,110,False,False,-16
+2026-10-30,Philadelphia 76ers,New York Knicks,98,93,False,True,5
+2026-10-30,Toronto Raptors,Orlando Magic,114,121,False,False,-7
+2026-10-30,Miami Heat,Indiana Pacers,145,125,False,True,20
+2026-10-30,Dallas Mavericks,Houston Rockets,116,111,False,True,5
+2026-10-30,Minnesota Timberwolves,LA Clippers,127,101,False,True,26
+2026-10-30,Golden State Warriors,Los Angeles Lakers,112,95,False,True,17
+2026-10-30,Phoenix Suns,Denver Nuggets,120,127,False,False,-7
+2026-10-31,Utah Jazz,Portland Trail Blazers,90,112,False,False,-22
+2026-10-31,Charlotte Hornets,Philadelphia 76ers,104,109,False,False,-5
+2026-10-31,New Orleans Pelicans,Atlanta Hawks,121,99,False,True,22
+2026-10-31,Memphis Grizzlies,Sacramento Kings,136,105,False,True,31
+2026-10-31,Milwaukee Bucks,Cleveland Cavaliers,111,136,False,False,-25
+2026-10-31,San Antonio Spurs,Minnesota Timberwolves,121,111,False,True,10
+2026-10-31,Houston Rockets,Oklahoma City Thunder,119,98,False,True,21
+2026-11-01,Orlando Magic,Boston Celtics,97,108,False,False,-11
+2026-11-01,Indiana Pacers,Brooklyn Nets,90,98,False,False,-8
+2026-11-01,Golden State Warriors,LA Clippers,124,112,False,True,12
+2026-11-01,Los Angeles Lakers,Toronto Raptors,131,125,False,True,6
+2026-11-02,Cleveland Cavaliers,Oklahoma City Thunder,112,117,False,False,-5
+2026-11-02,Charlotte Hornets,Detroit Pistons,91,124,False,False,-33
+2026-11-02,Indiana Pacers,Atlanta Hawks,104,108,False,False,-4
+2026-11-02,New York Knicks,Brooklyn Nets,103,90,False,True,13
+2026-11-02,Orlando Magic,Washington Wizards,94,103,False,False,-9
+2026-11-02,Philadelphia 76ers,Chicago Bulls,126,107,False,True,19
+2026-11-02,Dallas Mavericks,Sacramento Kings,100,115,False,False,-15
+2026-11-02,Memphis Grizzlies,New Orleans Pelicans,134,135,False,False,-1
+2026-11-02,Minnesota Timberwolves,Milwaukee Bucks,112,100,False,True,12
+2026-11-02,Houston Rockets,Boston Celtics,109,93,False,True,16
+2026-11-02,San Antonio Spurs,Utah Jazz,119,97,False,True,22
+2026-11-02,Denver Nuggets,Portland Trail Blazers,110,118,False,False,-8
+2026-11-02,Golden State Warriors,Phoenix Suns,116,113,False,True,3
+2026-11-02,LA Clippers,Toronto Raptors,118,125,False,False,-7
+2026-11-02,Los Angeles Lakers,Miami Heat,138,117,False,True,21
+2026-11-04,Detroit Pistons,Philadelphia 76ers,106,112,False,False,-6
+2026-11-04,Washington Wizards,Atlanta Hawks,105,120,False,False,-15
+2026-11-04,Boston Celtics,Milwaukee Bucks,109,102,False,True,7
+2026-11-04,Brooklyn Nets,Charlotte Hornets,114,104,False,True,10
+2026-11-04,New York Knicks,Chicago Bulls,135,105,False,True,30
+2026-11-04,Memphis Grizzlies,Indiana Pacers,103,107,False,False,-4
+2026-11-04,New Orleans Pelicans,Utah Jazz,120,113,False,True,7
+2026-11-04,Oklahoma City Thunder,Cleveland Cavaliers,124,116,False,True,8
+2026-11-04,Houston Rockets,Minnesota Timberwolves,107,117,False,False,-10
+2026-11-04,Denver Nuggets,Toronto Raptors,128,109,False,True,19
+2026-11-04,Phoenix Suns,Portland Trail Blazers,119,132,False,False,-13
+2026-11-04,San Antonio Spurs,Dallas Mavericks,112,111,False,True,1
+2026-11-04,Sacramento Kings,Los Angeles Lakers,103,116,False,False,-13
+2026-11-04,LA Clippers,Miami Heat,116,117,False,False,-1
+2026-11-05,Phoenix Suns,Orlando Magic,117,104,False,True,13
+2026-11-05,Golden State Warriors,Miami Heat,120,100,False,True,20
+2026-11-06,Atlanta Hawks,Washington Wizards,139,132,False,True,7
+2026-11-06,Charlotte Hornets,Boston Celtics,80,119,False,False,-39
+2026-11-06,Cleveland Cavaliers,Philadelphia 76ers,119,95,False,True,24
+2026-11-06,Dallas Mavericks,Utah Jazz,112,100,False,True,12
+2026-11-06,Memphis Grizzlies,Oklahoma City Thunder,97,128,False,False,-31
+2026-11-06,Milwaukee Bucks,Toronto Raptors,107,121,False,False,-14
+2026-11-06,New Orleans Pelicans,Minnesota Timberwolves,109,115,False,False,-6
+2026-11-06,Los Angeles Lakers,Portland Trail Blazers,124,118,False,True,6
+2026-11-06,Sacramento Kings,San Antonio Spurs,109,124,False,False,-15
+2026-11-07,Denver Nuggets,Indiana Pacers,114,102,True,True,12
+2026-11-07,Atlanta Hawks,Brooklyn Nets,124,121,False,True,3
+2026-11-07,Cleveland Cavaliers,New York Knicks,97,109,False,False,-12
+2026-11-07,Oklahoma City Thunder,Washington Wizards,114,75,False,True,39
+2026-11-07,Golden State Warriors,Orlando Magic,126,119,False,True,7
+2026-11-07,Phoenix Suns,Houston Rockets,102,99,False,True,3
+2026-11-07,Portland Trail Blazers,San Antonio Spurs,103,125,False,False,-22
+2026-11-08,Chicago Bulls,Philadelphia 76ers,121,127,False,False,-6
+2026-11-08,Detroit Pistons,Los Angeles Lakers,116,121,False,False,-5
+2026-11-08,Minnesota Timberwolves,Utah Jazz,115,100,False,True,15
+2026-11-08,Dallas Mavericks,Brooklyn Nets,130,93,False,True,37
+2026-11-08,Milwaukee Bucks,Boston Celtics,97,117,False,False,-20
+2026-11-08,LA Clippers,New Orleans Pelicans,139,123,False,True,16
+2026-11-08,Sacramento Kings,Miami Heat,108,114,False,False,-6
+2026-11-09,Atlanta Hawks,Los Angeles Lakers,114,124,False,False,-10
+2026-11-09,Charlotte Hornets,Cleveland Cavaliers,124,112,False,True,12
+2026-11-09,Detroit Pistons,Washington Wizards,122,111,False,True,11
+2026-11-09,Toronto Raptors,Memphis Grizzlies,102,118,False,False,-16
+2026-11-09,Dallas Mavericks,Indiana Pacers,125,122,False,True,3
+2026-11-09,Houston Rockets,Denver Nuggets,110,100,False,True,10
+2026-11-09,Phoenix Suns,San Antonio Spurs,96,122,False,False,-26
+2026-11-09,Golden State Warriors,New Orleans Pelicans,138,87,False,True,51
+2026-11-10,New York Knicks,Milwaukee Bucks,117,85,False,True,32
+2026-11-10,Philadelphia 76ers,Boston Celtics,101,123,False,False,-22
+2026-11-10,Phoenix Suns,LA Clippers,133,110,False,True,23
+2026-11-10,Utah Jazz,Miami Heat,109,115,False,False,-6
+2026-11-10,Sacramento Kings,Orlando Magic,100,107,False,False,-7
+2026-11-10,Portland Trail Blazers,Oklahoma City Thunder,123,103,False,True,20
+2026-11-11,Indiana Pacers,Washington Wizards,114,101,False,True,13
+2026-11-11,New York Knicks,Cleveland Cavaliers,107,115,False,False,-8
+2026-11-11,Toronto Raptors,Boston Celtics,93,98,False,False,-5
+2026-11-11,Chicago Bulls,San Antonio Spurs,119,124,False,False,-5
+2026-11-11,Memphis Grizzlies,Denver Nuggets,118,123,False,False,-5
+2026-11-11,Milwaukee Bucks,Los Angeles Lakers,112,123,False,False,-11
+2026-11-11,New Orleans Pelicans,Brooklyn Nets,111,145,False,False,-34
+2026-11-11,Utah Jazz,Orlando Magic,108,123,False,False,-15
+2026-11-11,Houston Rockets,Golden State Warriors,115,108,False,True,7
+2026-11-11,Portland Trail Blazers,Oklahoma City Thunder,118,108,False,True,10
+2026-11-12,Philadelphia 76ers,Toronto Raptors,123,112,False,True,11
+2026-11-12,Washington Wizards,Detroit Pistons,140,144,False,False,-4
+2026-11-12,Minnesota Timberwolves,Dallas Mavericks,133,94,False,True,39
+2026-11-12,Phoenix Suns,Charlotte Hornets,101,96,False,True,5
+2026-11-13,Indiana Pacers,New York Knicks,106,104,False,True,2
+2026-11-13,Orlando Magic,Milwaukee Bucks,107,99,False,True,8
+2026-11-13,Miami Heat,Cleveland Cavaliers,133,121,False,True,12
+2026-11-13,Chicago Bulls,Atlanta Hawks,125,117,False,True,8
+2026-11-13,New Orleans Pelicans,Memphis Grizzlies,111,142,False,False,-31
+2026-11-13,Houston Rockets,Utah Jazz,125,118,False,True,7
+2026-11-13,San Antonio Spurs,Golden State Warriors,123,85,False,True,38
+2026-11-13,Sacramento Kings,Portland Trail Blazers,107,120,False,False,-13
+2026-11-13,LA Clippers,Oklahoma City Thunder,113,112,False,True,1
+2026-11-14,New Orleans Pelicans,Denver Nuggets,108,116,False,False,-8
+2026-11-14,Cleveland Cavaliers,Dallas Mavericks,127,117,False,True,10
+2026-11-14,Miami Heat,Detroit Pistons,137,117,False,True,20
+2026-11-14,Memphis Grizzlies,Brooklyn Nets,129,110,False,True,19
+2026-11-14,Minnesota Timberwolves,Chicago Bulls,106,117,False,False,-11
+2026-11-15,Philadelphia 76ers,Indiana Pacers,131,124,False,True,7
+2026-11-15,Phoenix Suns,Los Angeles Lakers,123,131,False,False,-8
+2026-11-15,LA Clippers,Charlotte Hornets,113,105,False,True,8
+2026-11-15,Utah Jazz,San Antonio Spurs,102,110,False,False,-8
+2026-11-15,Boston Celtics,Dallas Mavericks,131,94,False,True,37
+2026-11-15,Toronto Raptors,New York Knicks,108,112,False,False,-4
+2026-11-15,Washington Wizards,Houston Rockets,119,147,False,False,-28
+2026-11-15,Milwaukee Bucks,Atlanta Hawks,106,113,False,False,-7
+2026-11-15,Sacramento Kings,Oklahoma City Thunder,103,125,False,False,-22
+2026-11-16,Boston Celtics,Orlando Magic,105,115,False,False,-10
+2026-11-16,Cleveland Cavaliers,Chicago Bulls,126,115,False,True,11
+2026-11-16,Washington Wizards,Memphis Grizzlies,120,136,False,False,-16
+2026-11-16,Brooklyn Nets,Philadelphia 76ers,123,135,False,False,-12
+2026-11-16,Miami Heat,Houston Rockets,128,110,False,True,18
+2026-11-16,Minnesota Timberwolves,Portland Trail Blazers,106,98,False,True,8
+2026-11-16,New Orleans Pelicans,Golden State Warriors,115,94,False,True,21
+2026-11-16,Denver Nuggets,Phoenix Suns,105,117,False,False,-12
+2026-11-17,Toronto Raptors,New York Knicks,102,111,False,False,-9
+2026-11-17,Minnesota Timberwolves,Portland Trail Blazers,106,105,False,True,1
+2026-11-17,San Antonio Spurs,Detroit Pistons,93,105,False,False,-12
+2026-11-17,Los Angeles Lakers,Charlotte Hornets,118,114,False,True,4
+2026-11-17,LA Clippers,Utah Jazz,107,132,False,False,-25
+2026-11-18,Cleveland Cavaliers,Memphis Grizzlies,121,124,False,False,-3
+2026-11-18,Indiana Pacers,Houston Rockets,104,119,False,False,-15
+2026-11-18,Miami Heat,Milwaukee Bucks,137,130,False,True,7
+2026-11-18,Orlando Magic,Philadelphia 76ers,116,121,False,False,-5
+2026-11-18,Brooklyn Nets,Chicago Bulls,107,137,False,False,-30
+2026-11-18,Toronto Raptors,Washington Wizards,99,103,False,False,-4
+2026-11-18,New Orleans Pelicans,Detroit Pistons,109,122,False,False,-13
+2026-11-18,Oklahoma City Thunder,Atlanta Hawks,112,117,False,False,-5
+2026-11-18,Denver Nuggets,Boston Celtics,105,101,False,True,4
+2026-11-18,Dallas Mavericks,Golden State Warriors,116,94,False,True,22
+2026-11-18,Los Angeles Lakers,Utah Jazz,97,109,False,False,-12
+2026-11-18,Sacramento Kings,Phoenix Suns,107,128,False,False,-21
+2026-11-19,Memphis Grizzlies,Golden State Warriors,126,98,False,True,28
+2026-11-19,Milwaukee Bucks,Portland Trail Blazers,114,124,False,False,-10
+2026-11-19,Minnesota Timberwolves,New York Knicks,99,102,False,False,-3
+2026-11-19,San Antonio Spurs,LA Clippers,124,112,False,True,12
+2026-11-20,Atlanta Hawks,Charlotte Hornets,111,97,False,True,14
+2026-11-20,Brooklyn Nets,Orlando Magic,111,113,False,False,-2
+2026-11-20,Cleveland Cavaliers,Indiana Pacers,128,119,False,True,9
+2026-11-20,Detroit Pistons,Toronto Raptors,102,105,False,False,-3
+2026-11-20,Chicago Bulls,Washington Wizards,94,98,False,False,-4
+2026-11-20,Oklahoma City Thunder,New Orleans Pelicans,126,120,False,True,6
+2026-11-20,Utah Jazz,Phoenix Suns,101,111,False,False,-10
+2026-11-20,Denver Nuggets,Houston Rockets,133,124,False,True,9
+2026-11-20,Los Angeles Lakers,Sacramento Kings,106,104,False,True,2
+2026-11-21,Philadelphia 76ers,Milwaukee Bucks,132,129,False,True,3
+2026-11-21,New York Knicks,Portland Trail Blazers,97,96,False,True,1
+2026-11-21,Dallas Mavericks,LA Clippers,110,100,False,True,10
+2026-11-21,Minnesota Timberwolves,Memphis Grizzlies,104,95,False,True,9
+2026-11-21,San Antonio Spurs,New Orleans Pelicans,114,91,False,True,23
+2026-11-21,Sacramento Kings,Boston Celtics,97,96,False,True,1
+2026-11-22,Atlanta Hawks,Detroit Pistons,107,97,False,True,10
+2026-11-22,Miami Heat,Oklahoma City Thunder,123,113,False,True,10
+2026-11-22,Washington Wizards,Orlando Magic,116,96,False,True,20
+2026-11-22,Chicago Bulls,Denver Nuggets,145,151,False,False,-6
+2026-11-22,Utah Jazz,Dallas Mavericks,114,116,False,False,-2
+2026-11-22,New York Knicks,Indiana Pacers,113,106,False,True,7
+2026-11-22,Golden State Warriors,Boston Celtics,88,87,False,True,1
+2026-11-23,Charlotte Hornets,Memphis Grizzlies,111,117,False,False,-6
+2026-11-23,Philadelphia 76ers,Portland Trail Blazers,111,128,False,False,-17
+2026-11-23,Indiana Pacers,Oklahoma City Thunder,125,120,False,True,5
+2026-11-23,Toronto Raptors,Milwaukee Bucks,111,116,False,False,-5
+2026-11-23,Minnesota Timberwolves,Brooklyn Nets,142,116,False,True,26
+2026-11-23,Chicago Bulls,Cleveland Cavaliers,122,108,False,True,14
+2026-11-23,New Orleans Pelicans,Phoenix Suns,119,123,False,False,-4
+2026-11-23,Houston Rockets,LA Clippers,116,104,False,True,12
+2026-11-23,Los Angeles Lakers,Utah Jazz,109,94,False,True,15
+2026-11-23,Sacramento Kings,San Antonio Spurs,107,123,False,False,-16
+2026-11-24,Orlando Magic,Detroit Pistons,86,104,False,False,-18
+2026-11-24,Washington Wizards,Boston Celtics,116,131,False,False,-15
+2026-11-24,Denver Nuggets,Dallas Mavericks,101,120,False,False,-19
+2026-11-25,Philadelphia 76ers,Miami Heat,111,104,False,True,7
+2026-11-25,Charlotte Hornets,Chicago Bulls,105,107,False,False,-2
+2026-11-25,New York Knicks,Cleveland Cavaliers,121,102,False,True,19
+2026-11-25,Oklahoma City Thunder,Minnesota Timberwolves,106,113,False,False,-7
+2026-11-25,Memphis Grizzlies,LA Clippers,115,97,False,True,18
+2026-11-25,Milwaukee Bucks,Brooklyn Nets,97,104,False,False,-7
+2026-11-25,Houston Rockets,Phoenix Suns,116,104,False,True,12
+2026-11-25,Golden State Warriors,Sacramento Kings,129,110,False,True,19
+2026-11-25,Portland Trail Blazers,San Antonio Spurs,116,111,False,True,5
+2026-11-27,New York Knicks,Miami Heat,105,108,False,False,-3
+2026-11-27,Detroit Pistons,Milwaukee Bucks,113,98,False,True,15
+2026-11-27,Indiana Pacers,Philadelphia 76ers,87,111,False,False,-24
+2026-11-27,Toronto Raptors,Brooklyn Nets,124,100,False,True,24
+2026-11-27,Boston Celtics,Atlanta Hawks,86,87,False,False,-1
+2026-11-27,Minnesota Timberwolves,Memphis Grizzlies,109,114,False,False,-5
+2026-11-27,Phoenix Suns,Dallas Mavericks,109,113,False,False,-4
+2026-11-27,San Antonio Spurs,Los Angeles Lakers,99,96,False,True,3
+2026-11-27,Utah Jazz,Denver Nuggets,107,120,False,False,-13
+2026-11-27,LA Clippers,New Orleans Pelicans,104,105,False,False,-1
+2026-11-27,Portland Trail Blazers,Golden State Warriors,116,94,False,True,22
+2026-11-28,Washington Wizards,Orlando Magic,91,116,False,False,-25
+2026-11-28,Charlotte Hornets,Brooklyn Nets,116,118,False,False,-2
+2026-11-28,Chicago Bulls,Indiana Pacers,108,107,False,True,1
+2026-11-28,Milwaukee Bucks,Oklahoma City Thunder,119,111,False,True,8
+2026-11-28,Houston Rockets,Philadelphia 76ers,131,93,False,True,38
