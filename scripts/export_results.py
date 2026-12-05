@@ -53,6 +53,8 @@ def fetch_season_results(season, retries=3, timeout=60):
 
 
 if __name__ == "__main__":
+    import sys
+    
     # season name -> where to save its CSV
     targets = {
         "2023-24": "2025-26/data/results_2023-24.csv",
@@ -60,9 +62,15 @@ if __name__ == "__main__":
         "2025-26": "2025-26/data/results.csv",
         "2026-27": "2026-27/data/results.csv",
     }
-    for season, path in targets.items():
+    # python scripts/export_results.py 2026-27   -> refresh one season
+    # python scripts/export_results.py           -> refresh all four
+    wanted = sys.argv[1:] or list(targets)
+    for season in wanted:
+        if season not in targets:
+            print(f"Unknown season {season}. Choose from: {', '.join(targets)}")
+            continue
         print(f"Fetching {season}...")
         results = fetch_season_results(season)
-        results.to_csv(path, index=False)
-        print(f"  saved {len(results)} games ({int(results.neutral.sum())} neutral-site) to {path}")
-        time.sleep(3)  # short pause so the NBA server doesn't block us
+        results.to_csv(targets[season], index=False)
+        print(f"  saved {len(results)} games ({int(results.neutral.sum())} neutral-site) to {targets[season]}")
+        time.sleep(3)    # short pause so the NBA server doesn't block us
