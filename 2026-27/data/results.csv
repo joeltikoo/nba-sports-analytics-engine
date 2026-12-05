@@ -285,3 +285,44 @@ date,home_team,away_team,home_pts,away_pts,neutral,home_win,margin
 2026-11-28,Chicago Bulls,Indiana Pacers,108,107,False,True,1
 2026-11-28,Milwaukee Bucks,Oklahoma City Thunder,119,111,False,True,8
 2026-11-28,Houston Rockets,Philadelphia 76ers,131,93,False,True,38
+2026-11-29,Memphis Grizzlies,Los Angeles Lakers,95,103,False,False,-8
+2026-11-29,San Antonio Spurs,Boston Celtics,126,105,False,True,21
+2026-11-29,Utah Jazz,Phoenix Suns,112,105,False,True,7
+2026-11-29,Cleveland Cavaliers,Miami Heat,119,124,False,False,-5
+2026-11-29,Detroit Pistons,Orlando Magic,101,108,False,False,-7
+2026-11-29,New York Knicks,Atlanta Hawks,108,132,False,False,-24
+2026-11-29,Toronto Raptors,Denver Nuggets,118,105,False,True,13
+2026-11-29,Portland Trail Blazers,New Orleans Pelicans,112,109,False,True,3
+2026-11-29,Golden State Warriors,LA Clippers,105,103,False,True,2
+2026-11-29,Sacramento Kings,Minnesota Timberwolves,98,116,False,False,-18
+2026-11-30,Charlotte Hornets,Washington Wizards,115,103,False,True,12
+2026-11-30,Detroit Pistons,Denver Nuggets,112,99,False,True,13
+2026-11-30,Brooklyn Nets,Oklahoma City Thunder,101,109,False,False,-8
+2026-11-30,Houston Rockets,Los Angeles Lakers,110,105,False,True,5
+2026-11-30,Dallas Mavericks,Boston Celtics,101,125,False,False,-24
+2026-11-30,Milwaukee Bucks,San Antonio Spurs,132,125,False,True,7
+2026-11-30,Sacramento Kings,New Orleans Pelicans,105,113,False,False,-8
+2026-12-01,Cleveland Cavaliers,Indiana Pacers,107,124,False,False,-17
+2026-12-01,Philadelphia 76ers,Memphis Grizzlies,103,97,False,True,6
+2026-12-01,Miami Heat,Atlanta Hawks,105,100,False,True,5
+2026-12-01,Chicago Bulls,New York Knicks,123,117,False,True,6
+2026-12-01,Houston Rockets,Toronto Raptors,119,114,False,True,5
+2026-12-01,Phoenix Suns,LA Clippers,94,104,False,False,-10
+2026-12-01,Portland Trail Blazers,Minnesota Timberwolves,104,113,False,False,-9
+2026-12-01,Golden State Warriors,Utah Jazz,110,114,False,False,-4
+2026-12-02,Detroit Pistons,Memphis Grizzlies,97,89,False,True,8
+2026-12-02,Philadelphia 76ers,Denver Nuggets,119,103,False,True,16
+2026-12-02,Boston Celtics,Charlotte Hornets,105,99,False,True,6
+2026-12-02,Dallas Mavericks,Orlando Magic,96,104,False,False,-8
+2026-12-02,Milwaukee Bucks,New York Knicks,114,103,False,True,11
+2026-12-02,New Orleans Pelicans,Los Angeles Lakers,123,129,False,False,-6
+2026-12-02,Oklahoma City Thunder,Brooklyn Nets,111,119,False,False,-8
+2026-12-02,Phoenix Suns,Sacramento Kings,116,101,False,True,15
+2026-12-02,LA Clippers,Minnesota Timberwolves,122,124,False,False,-2
+2026-12-02,Atlanta Hawks,Indiana Pacers,119,127,False,False,-8
+2026-12-02,San Antonio Spurs,Toronto Raptors,120,109,False,True,11
+2026-12-03,Miami Heat,Washington Wizards,125,121,False,True,4
+2026-12-03,Chicago Bulls,Cleveland Cavaliers,104,116,False,False,-12
+2026-12-03,Portland Trail Blazers,Utah Jazz,118,109,False,True,9
+2026-12-04,Atlanta Hawks,Philadelphia 76ers,107,98,False,True,9
+2026-12-04,Dallas Mavericks,San Antonio Spurs,122,129,False,False,-7
