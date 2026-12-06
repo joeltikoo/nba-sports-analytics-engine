@@ -131,7 +131,7 @@ date,home_team,away_team,home_pts,away_pts,neutral,home_win,margin
 2026-11-06,New Orleans Pelicans,Minnesota Timberwolves,109,115,False,False,-6
 2026-11-06,Los Angeles Lakers,Portland Trail Blazers,124,118,False,True,6
 2026-11-06,Sacramento Kings,San Antonio Spurs,109,124,False,False,-15
-2026-11-07,Denver Nuggets,Indiana Pacers,114,102,True,True,12
+2026-11-07,Indiana Pacers,Denver Nuggets,102,114,True,False,-12
 2026-11-07,Atlanta Hawks,Brooklyn Nets,124,121,False,True,3
 2026-11-07,Cleveland Cavaliers,New York Knicks,97,109,False,False,-12
 2026-11-07,Oklahoma City Thunder,Washington Wizards,114,75,False,True,39
@@ -326,3 +326,5 @@ date,home_team,away_team,home_pts,away_pts,neutral,home_win,margin
 2026-12-03,Portland Trail Blazers,Utah Jazz,118,109,False,True,9
 2026-12-04,Atlanta Hawks,Philadelphia 76ers,107,98,False,True,9
 2026-12-04,Dallas Mavericks,San Antonio Spurs,122,129,False,False,-7
+2026-12-05,Detroit Pistons,Boston Celtics,103,117,False,False,-14
+2026-12-05,Portland Trail Blazers,Memphis Grizzlies,88,102,False,False,-14
