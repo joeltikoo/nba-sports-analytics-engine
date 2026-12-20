@@ -2,7 +2,7 @@ name: Refresh 2026-27 results
 
 on:
   schedule:
-    - cron: "0 10 * * *"   # daily at 10:00 UTC, after the last West Coast games end
+    - cron: "17 10 * * *"   # daily at 10:17 UTC, after the last West Coast games end
   workflow_dispatch:        # lets you run it by hand to test
 
 permissions:
