@@ -4,7 +4,7 @@ import pandas as pd
 from nba_api.stats.endpoints import leaguegamelog
 
 
-def fetch_season_results(season, retries=3, timeout=60):
+def fetch_season_results(season, retries=5, timeout=60):
     """Pull every regular season game and return one row per game."""
     for attempt in range(retries):
         try:
@@ -20,7 +20,7 @@ def fetch_season_results(season, retries=3, timeout=60):
             print(f"  attempt {attempt + 1} failed: {e}")
             if attempt == retries - 1:
                 raise
-            time.sleep(5)
+            time.sleep(5 * 2**attempt)
 
     df = df[["GAME_ID", "GAME_DATE", "TEAM_NAME", "MATCHUP", "PTS"]].copy()
     df["is_away"] = df["MATCHUP"].str.contains(" @ ")
