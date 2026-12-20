@@ -1,0 +1,44 @@
+name: Refresh 2026-27 results
+
+on:
+  schedule:
+    - cron: "0 10 * * *"   # daily at 10:00 UTC, after the last West Coast games end
+  workflow_dispatch:        # lets you run it by hand to test
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install pandas nba_api
+
+      - name: Download the latest results
+        run: python scripts/export_results.py 2026-27
+
+      - name: Sanity check (never let the file shrink)
+        run: |
+          python - <<'EOF'
+          import io, subprocess
+          import pandas as pd
+          old = pd.read_csv(io.StringIO(subprocess.check_output(
+              ["git", "show", "HEAD:2026-27/data/results.csv"], text=True)))
+          new = pd.read_csv("2026-27/data/results.csv")
+          assert len(new) >= len(old), f"results shrank: {len(old)} -> {len(new)}"
+          print(f"{len(old)} -> {len(new)} games")
+          EOF
+
+      - name: Commit if anything changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add 2026-27/data/results.csv
+          git diff --cached --quiet || (git commit -m "Refresh 2026-27 results" && git push)
